@@ -1,0 +1,31 @@
+SkyRoads Multiplayer Racing Game - Asset Sources (CC0 Public Domain)
+=========================================================================
+All 3D models and audio assets below are CC0 (Public Domain) from Kenney.nl:
+
+1. Car Models (3D FBX + Textures):
+   - Kenney Car Kit
+   - Source URL: https://kenney.nl/assets/car-kit
+   - Location in Project: Assets/Models/CarKit/
+   - Kenney Toy Car Kit (Player 1 & Player 2 Racing Vehicles)
+   - Source URL: https://kenney.nl/assets/toy-car-kit
+   - Location in Project: Assets/Models/ToyCarKit/
+
+2. Modular Racing Track, Barriers, Start/Finish Banners & Flags (3D FBX + Textures):
+   - Kenney Racing Kit
+   - Source URL: https://kenney.nl/assets/racing-kit
+   - Location in Project: Assets/Models/RacingKit/
+
+3. Space Platforms, Corridors/Tunnels & Asteroids/Rocks (3D FBX):
+   - Kenney Space Kit
+   - Source URL: https://kenney.nl/assets/space-kit
+   - Location in Project: Assets/Models/SpaceKit/
+
+4. Engine, Shield, Power-Up & Sci-Fi Sound Effects (Audio .ogg):
+   - Kenney Sci-Fi Sounds
+   - Source URL: https://kenney.nl/assets/sci-fi-sounds
+   - Location in Project: Assets/Audio/SciFi/
+
+5. Collision & Impact Sound Effects (Audio .ogg):
+   - Kenney Impact Sounds
+   - Source URL: https://kenney.nl/assets/impact-sounds
+   - Location in Project: Assets/Audio/Impact/
